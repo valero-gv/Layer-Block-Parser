@@ -1,0 +1,6 @@
+.next
+dist
+server
+package-lock.json
+node_modules
+.gitignore
